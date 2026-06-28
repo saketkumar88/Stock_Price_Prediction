@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LSTM Stock Forecast Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Stock Forecasting Engine</h1>
+            <p>Dynamically trains a custom LSTM Neural Network on the latest 2-year market history.</p>
+        </header>
+
+        <section class="search-section">
+            <div class="search-box">
+                <input type="text" id="tickerInput" placeholder="Enter Ticker (e.g., ADANIPOWER.NS, RELIANCE.NS)" value="ADANIPOWER.NS">
+                <button id="forecastBtn">Generate Forecast</button>
+            </div>
+            <div class="quick-tags">
+                <span>Quick Select:</span>
+                <button class="tag" data-ticker="ADANIPOWER.NS">Adani Power</button>
+                <button class="tag" data-ticker="RELIANCE.NS">Reliance</button>
+                <button class="tag" data-ticker="TCS.NS">TCS</button>
+                <button class="tag" data-ticker="INFY.NS">Infosys</button>
+            </div>
+        </section>
+
+        <div id="loaderContainer" class="loader-container hidden">
+            <div class="spinner"></div>
+            <h3>Training LSTM Neural Network...</h3>
+            <p>Fetching 2 years of live market data. Please stand by (1-2 minutes).</p>
+        </div>
+
+        <section id="resultsSection" class="results-section hidden">
+            <div class="current-status">
+                <h2>Stock Ticker: <span id="displaySymbol">-</span></h2>
+                <div class="price-badge">Last Closing Price: ₹<span id="displayClose">-</span></div>
+            </div>
+            
+            <div class="forecast-grid">
+                <div class="forecast-card day-1">
+                    <h3>Day 1 Prediction</h3>
+                    <div class="predicted-price">₹<span id="day1Price">-</span></div>
+                    <p class="forecast-date">Tomorrow</p>
+                </div>
+                <div class="forecast-card day-2">
+                    <h3>Day 2 Prediction</h3>
+                    <div class="predicted-price">₹<span id="day2Price">-</span></div>
+                    <p class="forecast-date">Day After</p>
+                </div>
+                <div class="forecast-card day-3">
+                    <h3>Day 3 Prediction</h3>
+                    <div class="predicted-price">₹<span id="day3Price">-</span></div>
+                    <p class="forecast-date">3 Days Out</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

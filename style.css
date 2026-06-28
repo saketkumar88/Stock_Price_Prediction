@@ -1,0 +1,116 @@
+/* Basic Page Setup */
+body {
+    background-color: #f0f2f5;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto; /* Centers the whole dashboard on the screen */
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #2563eb;
+    margin-bottom: 5px;
+}
+
+/* Base style for our three main sections */
+.search-section, .loader-container, .results-section {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Input field and Buttons */
+#tickerInput {
+    width: 70%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#forecastBtn {
+    width: 25%;
+    padding: 10px;
+    font-size: 16px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#forecastBtn:hover {
+    background-color: #1d4ed8;
+}
+
+/* Quick Select Tags */
+.quick-tags {
+    margin-top: 15px;
+}
+
+.tag {
+    background-color: #e5e7eb;
+    border: 1px solid #d1d5db;
+    color: #374151;
+    padding: 5px 10px;
+    border-radius: 4px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.tag:hover {
+    background-color: #d1d5db;
+}
+
+/* Simple Text-Based Loader */
+.loader-container {
+    text-align: center;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* Results Display */
+.current-status {
+    border-bottom: 2px solid #eeeeee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.price-badge {
+    margin-top: 5px;
+    font-size: 18px;
+    color: #16a34a; /* Green color for the price */
+    font-weight: bold;
+}
+
+/* Simplest Stacked Layout for Forecast Cards */
+.forecast-card {
+    background-color: #f9fafb;
+    border-left: 5px solid #2563eb; /* Adds a nice blue accent line on the left */
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.predicted-price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2563eb;
+    margin: 5px 0;
+}
+
+/* Helper class to hide elements */
+.hidden {
+    display: none;
+}
